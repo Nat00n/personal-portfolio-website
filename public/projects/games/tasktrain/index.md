@@ -4,7 +4,7 @@ summary: Educational browser game teaching algorithms.
 date: 2026-01-01
 featured: true
 tags: [Godot, Educational]
-thumbnail: StartMenuPic.png
+thumbnail: StartMenuLeaderboard.png
 links:
   - label: Itch.io
     url: https://nat00n.itch.io/tasktrain
@@ -14,27 +14,25 @@ links:
 
 ## Overview
 
-What it is and what you learned.
+Task Train was designed and developed for my undergraduate dissertation whilst studying Computer Science at Aberdeen University.
 
-### More
+The purpose of the game was to examine the effectiveness of Game-Based Learning for teaching algorithms in Python.
 
-- hello
+The design was structured around studied methods for delivering educational material using methods such as scaffolding.
 
-`code`
+Development utilised the Godot engine along side pre-made assets which have been credited in my dissertation and on the Itch page.
 
-```py
-for i in range(10):
-  print(i)
-```
+A core goal for
 
-Hello | Hello | Silly
+### Task Train
 
-> quote
+## Images From Task Train
 
-[external link](https://youtube.com)
-
-[internal link](/projects/b1ts-f1b)
-
-![Main menu](StartMenuPic.png)
+![Start Menu](StartMenuLeaderboard.png)
+![Level Select](LevelSelectAllProgressionSteps.png)
+![Level 1](Level_1.png)
+![Level 2](Level_1.png)
+![Code Editor Tab](CodeEditorTab.png)
+![Guide Tab](GuideTab.png)
 
 <!-- This is a comment -->
