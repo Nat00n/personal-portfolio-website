@@ -7,7 +7,7 @@ export default function Footer() {
 
           |
 
-          Contact me at <a href="mailto:Nathan.Douglas04@Outlook.com" className="text-secondary-foreground hover:text-primary-foreground">Nathan.Douglas04@Outlook.com</a>
+          Contact me at <a href="mailto:Nathan.Douglas04@Outlook.com" className="text-secondary-foreground hover:text-primary-foreground wrap-anywhere">Nathan.Douglas04@Outlook.com</a>
         </p>
       </div>
     </footer>

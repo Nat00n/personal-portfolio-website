@@ -37,7 +37,7 @@ export default function HomePage() {
             <p>I am a junior <b>Game</b> and <b>Software Developer</b>.</p>
             <p>I spend my free time developing systems for games and software projects, these can be viewed below or at these links :</p>
             
-            <div className="flex justify-center gap-4">
+            <div className="flex flex-wrap justify-center gap-4">
               <CustomLink href="/projects">
                 Project Gallery
               </CustomLink>
