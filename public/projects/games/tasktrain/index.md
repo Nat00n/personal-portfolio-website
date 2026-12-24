@@ -65,5 +65,3 @@ Along side this, persistence across sessions was implemented for ease of use, al
 ![Level 2](Level_2.png)
 ![Code Editor Tab](CodeEditorTab.png)
 ![Guide Tab](GuideTab.png)
-
-<!-- This is a comment -->

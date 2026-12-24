@@ -1,15 +1,19 @@
 ---
-title: B1ts F1b
-summary: Progressive puzzle game
-date: 2026-01-01
+title: Corrupted World
+summary: Wave based enemy rush game
+date: 2026-08-24
 featured: true
-tags: [Godot, Educational]
-thumbnail: #cover.webp
+tags: [Godot, Game Jam]
+thumbnail: Picture1.png
 links:
   - label: Itch.io
-    url: https://nat00n.itch.io/b1tsf1b
+    url: https://nat00n.itch.io/corrupted-world
 ---
 
-## Overview
+## Corrupted World
 
-Bits be fibbing
+### Gameplay Loop
+
+## Images From Corrupted World
+
+![Image 1](Picture1.png)
