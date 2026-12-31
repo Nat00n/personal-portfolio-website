@@ -18,6 +18,14 @@ Developed for the Do You WANNA Jam?! 2026 game jam.
 
 ### Gameplay Loop
 
+The premise of the game is to progress through the waves of enemies, gaining more score the faster you accomplish this.
+
+The player's character type changes randomly affecting how they can attack.
+The attack method matches one of the 4 enemy types.
+
+Enemies spawn in groups at the start of each wave.
+The next wave can be started by map being cleared of enemies or by a set time increment.
+
 ### Development of Corrupted World
 
 For this game jam I wanted to work with a team so I made a post on the game jam's online forum.
@@ -31,7 +39,7 @@ As well as the player controls and capabiltiies, wave spawning and score mechani
 The enemies and player were implemented in a way such that they can all use any weapon from the 4 available as a means to attack, allowing me to easily implement the player's constantly changing mode.
 
 From the planning stage of development there was many features we planned to implement, most of which I managed, however due to the time constraints there was one main feature that didn't make the cut.
-This tile effects on the ground as a result from events in teh game such as enemies dying, the players movement or wave changes.
+This included a feature where the evnironment changes and applies affects to the ground tiles based on events such as enemies attacking, dying, the players movement or wave changes.
 
 ## Images From Corrupted World
 

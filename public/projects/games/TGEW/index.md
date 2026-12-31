@@ -1,7 +1,7 @@
 ---
 title: The Great Emu War
 summary: Top down puzzle obstacle course game themed around the Emu War of 1932
-date: 2026-01-01
+date: 2026-01-02
 featured: true
 tags: [Godot, Game Jam]
 thumbnail: TGEWLevel5.png
